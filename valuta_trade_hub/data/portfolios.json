@@ -1,0 +1,15 @@
+[
+  {
+    "username": "bob",
+    "wallets": {
+      "USD": "70.0",
+      "EUR": "50.0"
+    }
+  },
+  {
+    "username": "alice",
+    "wallets": {
+      "USD": "100.0"
+    }
+  }
+]

@@ -1,0 +1,19 @@
+.PHONY: install project build publish package-install lint
+
+install:
+	poetry install
+
+project:
+	poetry run project
+
+build:
+	poetry build
+
+publish:
+	poetry publish --dry-run
+
+package-install:
+	pip install --force-reinstall dist/*.whl
+
+lint:
+	poetry run ruff check .

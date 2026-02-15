@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "valutatrade-hub"
+version = "0.1.0"
+description = "CLI-сервис ValutaTrade Hub"
+authors = ["FedotovAleksandr2601 <yovugarocu45@yandex.ru>"]
+readme = "README.md"
+
+[tool.poetry.scripts]
+project = "main:main"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+prettytable = "^3.17.0"
+requests = "^2.32.5"
+
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.15.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
